@@ -186,3 +186,10 @@ OpenSwarm supports multiple languages via `messages_*.properties` resource bundl
 2. Translate all ~400 keys
 3. Open a PR with `i18n: zh` in title
 4. A native speaker reviews before merge
+
+
+## ⭐ Star History
+[![Star History Chart](https://api.star-history.com/svg?repos=JohnatasHeque/OpenSwarm&type=Date)](https://star-history.com/#JohnatasHeque/OpenSwarm&Date)
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
